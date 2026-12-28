@@ -1,0 +1,602 @@
+{
+  "validation": {
+    "cutoff": 90,
+    "horizon": 30,
+    "total": 50,
+    "excluded": 7,
+    "observed": 2,
+    "censored": 41,
+    "paired": 2,
+    "negatives": 43,
+    "positives": 0,
+    "metrics": {
+      "median": {
+        "mae_days": 9.0,
+        "within14": 2,
+        "false_alerts": 0,
+        "misses": 0
+      },
+      "linear": {
+        "mae_days": 9.0,
+        "within14": 2,
+        "false_alerts": 0,
+        "misses": 0
+      }
+    },
+    "rows": [
+      {
+        "tenant": "org-01",
+        "actual": null,
+        "median": 106,
+        "linear": 107
+      },
+      {
+        "tenant": "org-02",
+        "actual": null,
+        "median": 94,
+        "linear": 87
+      },
+      {
+        "tenant": "org-03",
+        "actual": null,
+        "median": 60,
+        "linear": 55
+      },
+      {
+        "tenant": "org-04",
+        "actual": null,
+        "median": 72,
+        "linear": 74
+      },
+      {
+        "tenant": "org-05",
+        "actual": null,
+        "median": 108,
+        "linear": 109
+      },
+      {
+        "tenant": "org-07",
+        "actual": null,
+        "median": 93,
+        "linear": 91
+      },
+      {
+        "tenant": "org-08",
+        "actual": null,
+        "median": 90,
+        "linear": 85
+      },
+      {
+        "tenant": "org-09",
+        "actual": null,
+        "median": 73,
+        "linear": 66
+      },
+      {
+        "tenant": "org-10",
+        "actual": 27,
+        "median": 37,
+        "linear": 39
+      },
+      {
+        "tenant": "org-11",
+        "actual": null,
+        "median": 87,
+        "linear": 90
+      },
+      {
+        "tenant": "org-12",
+        "actual": null,
+        "median": 110,
+        "linear": 106
+      },
+      {
+        "tenant": "org-14",
+        "actual": null,
+        "median": 36,
+        "linear": 37
+      },
+      {
+        "tenant": "org-15",
+        "actual": null,
+        "median": 58,
+        "linear": 56
+      },
+      {
+        "tenant": "org-16",
+        "actual": null,
+        "median": 97,
+        "linear": 99
+      },
+      {
+        "tenant": "org-17",
+        "actual": null,
+        "median": 98,
+        "linear": 104
+      },
+      {
+        "tenant": "org-18",
+        "actual": null,
+        "median": 75,
+        "linear": 77
+      },
+      {
+        "tenant": "org-19",
+        "actual": null,
+        "median": 100,
+        "linear": 96
+      },
+      {
+        "tenant": "org-21",
+        "actual": null,
+        "median": 72,
+        "linear": 79
+      },
+      {
+        "tenant": "org-22",
+        "actual": null,
+        "median": 94,
+        "linear": 89
+      },
+      {
+        "tenant": "org-23",
+        "actual": null,
+        "median": 41,
+        "linear": 40
+      },
+      {
+        "tenant": "org-24",
+        "actual": null,
+        "median": 108,
+        "linear": 104
+      },
+      {
+        "tenant": "org-25",
+        "actual": null,
+        "median": 80,
+        "linear": 86
+      },
+      {
+        "tenant": "org-26",
+        "actual": 30,
+        "median": 38,
+        "linear": 36
+      },
+      {
+        "tenant": "org-28",
+        "actual": null,
+        "median": 79,
+        "linear": 76
+      },
+      {
+        "tenant": "org-29",
+        "actual": null,
+        "median": 82,
+        "linear": 80
+      },
+      {
+        "tenant": "org-30",
+        "actual": null,
+        "median": 70,
+        "linear": 66
+      },
+      {
+        "tenant": "org-31",
+        "actual": null,
+        "median": 99,
+        "linear": 97
+      },
+      {
+        "tenant": "org-32",
+        "actual": null,
+        "median": 47,
+        "linear": 45
+      },
+      {
+        "tenant": "org-33",
+        "actual": null,
+        "median": 72,
+        "linear": 73
+      },
+      {
+        "tenant": "org-35",
+        "actual": null,
+        "median": 51,
+        "linear": 52
+      },
+      {
+        "tenant": "org-36",
+        "actual": null,
+        "median": 67,
+        "linear": 62
+      },
+      {
+        "tenant": "org-37",
+        "actual": null,
+        "median": 97,
+        "linear": 95
+      },
+      {
+        "tenant": "org-38",
+        "actual": null,
+        "median": 99,
+        "linear": 93
+      },
+      {
+        "tenant": "org-39",
+        "actual": null,
+        "median": 49,
+        "linear": 54
+      },
+      {
+        "tenant": "org-40",
+        "actual": null,
+        "median": 53,
+        "linear": 58
+      },
+      {
+        "tenant": "org-42",
+        "actual": null,
+        "median": 60,
+        "linear": 65
+      },
+      {
+        "tenant": "org-43",
+        "actual": null,
+        "median": 110,
+        "linear": 108
+      },
+      {
+        "tenant": "org-44",
+        "actual": null,
+        "median": 73,
+        "linear": 72
+      },
+      {
+        "tenant": "org-45",
+        "actual": null,
+        "median": 54,
+        "linear": 51
+      },
+      {
+        "tenant": "org-46",
+        "actual": null,
+        "median": 101,
+        "linear": 100
+      },
+      {
+        "tenant": "org-47",
+        "actual": null,
+        "median": 84,
+        "linear": 85
+      },
+      {
+        "tenant": "org-49",
+        "actual": null,
+        "median": 41,
+        "linear": 38
+      },
+      {
+        "tenant": "org-50",
+        "actual": null,
+        "median": 100,
+        "linear": 99
+      }
+    ]
+  },
+  "test": {
+    "cutoff": 120,
+    "horizon": 60,
+    "total": 50,
+    "excluded": 2,
+    "observed": 29,
+    "censored": 19,
+    "paired": 27,
+    "negatives": 43,
+    "positives": 5,
+    "metrics": {
+      "median": {
+        "mae_days": 4.074,
+        "within14": 24,
+        "false_alerts": 0,
+        "misses": 0
+      },
+      "linear": {
+        "mae_days": 6.63,
+        "within14": 22,
+        "false_alerts": 0,
+        "misses": 0
+      }
+    },
+    "rows": [
+      {
+        "tenant": "org-01",
+        "actual": null,
+        "median": 80,
+        "linear": 79
+      },
+      {
+        "tenant": "org-02",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-03",
+        "actual": 13,
+        "median": 13,
+        "linear": 8
+      },
+      {
+        "tenant": "org-04",
+        "actual": null,
+        "median": 68,
+        "linear": null
+      },
+      {
+        "tenant": "org-05",
+        "actual": 54,
+        "median": 54,
+        "linear": 55
+      },
+      {
+        "tenant": "org-06",
+        "actual": null,
+        "median": 72,
+        "linear": 61
+      },
+      {
+        "tenant": "org-07",
+        "actual": 41,
+        "median": 61,
+        "linear": 62
+      },
+      {
+        "tenant": "org-08",
+        "actual": 56,
+        "median": 53,
+        "linear": 54
+      },
+      {
+        "tenant": "org-09",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-11",
+        "actual": null,
+        "median": 79,
+        "linear": null
+      },
+      {
+        "tenant": "org-12",
+        "actual": 51,
+        "median": 53,
+        "linear": 52
+      },
+      {
+        "tenant": "org-13",
+        "actual": null,
+        "median": 84,
+        "linear": 72
+      },
+      {
+        "tenant": "org-14",
+        "actual": 7,
+        "median": 7,
+        "linear": 7
+      },
+      {
+        "tenant": "org-15",
+        "actual": 25,
+        "median": 24,
+        "linear": 25
+      },
+      {
+        "tenant": "org-16",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-17",
+        "actual": null,
+        "median": 62,
+        "linear": 37
+      },
+      {
+        "tenant": "org-18",
+        "actual": null,
+        "median": 65,
+        "linear": null
+      },
+      {
+        "tenant": "org-19",
+        "actual": 43,
+        "median": 41,
+        "linear": 43
+      },
+      {
+        "tenant": "org-20",
+        "actual": null,
+        "median": 55,
+        "linear": 60
+      },
+      {
+        "tenant": "org-21",
+        "actual": 34,
+        "median": 50,
+        "linear": 50
+      },
+      {
+        "tenant": "org-22",
+        "actual": 60,
+        "median": 57,
+        "linear": 59
+      },
+      {
+        "tenant": "org-23",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-24",
+        "actual": 54,
+        "median": 53,
+        "linear": 19
+      },
+      {
+        "tenant": "org-25",
+        "actual": null,
+        "median": 74,
+        "linear": null
+      },
+      {
+        "tenant": "org-27",
+        "actual": 50,
+        "median": 56,
+        "linear": 57
+      },
+      {
+        "tenant": "org-28",
+        "actual": 32,
+        "median": 47,
+        "linear": 46
+      },
+      {
+        "tenant": "org-29",
+        "actual": 50,
+        "median": 44,
+        "linear": 49
+      },
+      {
+        "tenant": "org-30",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-31",
+        "actual": 57,
+        "median": 61,
+        "linear": 32
+      },
+      {
+        "tenant": "org-32",
+        "actual": 34,
+        "median": 36,
+        "linear": null
+      },
+      {
+        "tenant": "org-33",
+        "actual": 26,
+        "median": 25,
+        "linear": 26
+      },
+      {
+        "tenant": "org-34",
+        "actual": 24,
+        "median": 25,
+        "linear": 25
+      },
+      {
+        "tenant": "org-35",
+        "actual": 19,
+        "median": 22,
+        "linear": 22
+      },
+      {
+        "tenant": "org-36",
+        "actual": 32,
+        "median": 31,
+        "linear": 33
+      },
+      {
+        "tenant": "org-37",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-38",
+        "actual": 43,
+        "median": 40,
+        "linear": 15
+      },
+      {
+        "tenant": "org-39",
+        "actual": 43,
+        "median": 52,
+        "linear": null
+      },
+      {
+        "tenant": "org-40",
+        "actual": 16,
+        "median": 17,
+        "linear": 17
+      },
+      {
+        "tenant": "org-41",
+        "actual": 6,
+        "median": 6,
+        "linear": 6
+      },
+      {
+        "tenant": "org-42",
+        "actual": 26,
+        "median": 35,
+        "linear": 36
+      },
+      {
+        "tenant": "org-43",
+        "actual": null,
+        "median": 74,
+        "linear": 77
+      },
+      {
+        "tenant": "org-44",
+        "actual": null,
+        "median": null,
+        "linear": null
+      },
+      {
+        "tenant": "org-45",
+        "actual": 12,
+        "median": 14,
+        "linear": 7
+      },
+      {
+        "tenant": "org-46",
+        "actual": null,
+        "median": 89,
+        "linear": null
+      },
+      {
+        "tenant": "org-47",
+        "actual": 34,
+        "median": 35,
+        "linear": 34
+      },
+      {
+        "tenant": "org-48",
+        "actual": 47,
+        "median": 55,
+        "linear": 46
+      },
+      {
+        "tenant": "org-49",
+        "actual": 8,
+        "median": 7,
+        "linear": 8
+      },
+      {
+        "tenant": "org-50",
+        "actual": null,
+        "median": 69,
+        "linear": 71
+      }
+    ]
+  }
+}

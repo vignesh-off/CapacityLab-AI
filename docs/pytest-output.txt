@@ -1,0 +1,5 @@
+Linux x86-64 | Python 3.12.16 | CPU | MiniLM enabled
+MODEL_TEST=1 python -m pytest -q
+
+.................                                                        [100%]
+17 passed in 28.19s

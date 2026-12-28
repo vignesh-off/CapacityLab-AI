@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.sqlite*
+*.db*
+.env*
+.private/
+.streamlit/secrets.toml
+
+*.py[cod]
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
